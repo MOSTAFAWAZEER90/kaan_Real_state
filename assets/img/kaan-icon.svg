@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512" role="img" aria-label="Kaan">
+  <!-- KAAN — الأيقونة (صورة البروفايل / الفافيكون) -->
+  <defs>
+    <clipPath id="kaani-kclip"><rect x="0" y="16" width="75" height="84"/></clipPath>
+    <linearGradient id="kaani-silver" gradientUnits="userSpaceOnUse" x1="48" y1="46" x2="152" y2="166">
+      <stop offset="0" stop-color="#8C939D"/>
+      <stop offset=".32" stop-color="#EEF0F3"/>
+      <stop offset=".52" stop-color="#A7AEB8"/>
+      <stop offset=".74" stop-color="#F7F8FA"/>
+      <stop offset="1" stop-color="#8A919B"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="#0E1B33"/>
+  <g transform="translate(66 83.2) scale(.8)" fill="none" stroke="#FFFFFF" stroke-width="14">
+    <g clip-path="url(#kaani-kclip)">
+      <line x1="7" y1="10" x2="7" y2="110"/>
+      <line x1="-5" y1="94.3" x2="62" y2="8"/>
+      <line x1="30" y1="49.2" x2="62" y2="108"/>
+    </g>
+  </g>
+  <path d="M52 92 L100 51.7 L148 92 V163" fill="none" stroke="url(#kaani-silver)" stroke-width="7"/>
+  <g fill="url(#kaani-silver)">
+    <rect x="91" y="64" width="8" height="8" rx="1"/><rect x="101" y="64" width="8" height="8" rx="1"/>
+    <rect x="91" y="74" width="8" height="8" rx="1"/><rect x="101" y="74" width="8" height="8" rx="1"/>
+  </g>
+</svg>
